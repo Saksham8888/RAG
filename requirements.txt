@@ -1,0 +1,5 @@
+agno>=2.2.10
+streamlit>=1.40.2
+groq>=1.1.1
+gTTS>=2.5.1
+firecrawl-py>=1.0.0
